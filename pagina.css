@@ -1,0 +1,295 @@
+body {
+    margin: 0;
+    padding: 0;
+}
+/* Reseteo general y fuentes */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', 'Helvetica Neue', sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #f7f9fa;
+    color: #333;
+}
+
+/* ================= VISTA PRINCIPAL (HERO Y PRODUCTOS) ================= */
+
+.vista-principal {
+    background-color: #f7f9fa;
+    padding-bottom: 60px;
+}
+
+/* Barra de Navegación */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #0b2240; /* Azul oscuro corporativo */
+    padding: 15px 5%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.logo-pesca {
+    color: #ffffff;
+}
+
+.logo-manta {
+    background-color: #d8f633; /* Amarillo fosforescente del logo */
+    color: #0b2240;
+    padding: 2px 6px;
+    border-radius: 3px;
+    margin-left: 2px;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: #b0c4de;
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover, .nav-links a.active {
+    color: #ffffff;
+}
+
+/* Hero Section */
+.hero {
+    background: linear-gradient(rgba(11, 34, 64, 0.4), rgba(11, 34, 64, 0.6)), 
+                url('mar.jpg') no-repeat center center/cover;
+    height: 70vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 0 20px;
+}
+
+.hero-content {
+    max-width: 900px;
+    color: #ffffff;
+}
+
+.hero-content h1 {
+    font-size: 38px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    line-height: 1.3;
+}
+
+.hero-content p {
+    font-size: 18px;
+    margin-bottom: 35px;
+    color: #e2e8f0;
+    font-weight: 400;
+}
+
+.btn-cotizar {
+    background-color: #d8f633;
+    color: #0b2240;
+    text-decoration: none;
+    padding: 14px 28px;
+    font-weight: bold;
+    font-size: 14px;
+    border-radius: 4px;
+    letter-spacing: 0.5px;
+    transition: transform 0.2s, background-color 0.3s;
+    display: inline-block;
+}
+
+.btn-cotizar:hover {
+    background-color: #c2dd2a;
+    transform: translateY(-2px);
+}
+
+/* Productos */
+.productos-section {
+    padding: 60px 5%;
+    text-align: center;
+}
+
+.section-title {
+    font-size: 28px;
+    color: #0f2c59;
+    margin-bottom: 40px;
+    font-weight: 700;
+}
+
+.productos-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.producto-card {
+    background: #ffffff;
+    border-radius: 8px;
+    overflow: hidden;
+    width: 450px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Imágenes simuladas de los productos de las fotos */
+.producto-img {
+    height: 250px;
+    background-size: cover;
+    background-position: center;
+}
+
+.bg-atun {
+    background-image: url('fish.jpg')
+}
+
+.bg-dorado {
+    background-image: url('https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&fit=crop&w=600&q=80');
+}
+
+.producto-info {
+    padding: 25px;
+    flex-grow: 1;
+}
+
+.producto-info h3 {
+    color: #0f2c59;
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+.producto-info p {
+    color: #666;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+
+/* ================= VISTA FORMULARIO (FONDO AZUL) ================= */
+
+.vista-formulario {
+    background-color: #0f386b; 
+    padding: 80px 20px 0 20px; /* Aseguramos que el padding inferior sea 0 */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: calc(100vh - 67px); 
+    justify-content: center;
+    margin-bottom: 0;          /* Eliminamos cualquier margen inferior */
+}
+
+.formulario-container {
+    background-color: #ffffff;
+    border-radius: 12px;
+    padding: 40px;
+    width: 100%;
+    max-width: 650px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+    margin-bottom: 50px;       /* El espacio se lo damos a la tarjeta, no al contenedor azul */
+}
+
+.formulario-container h2 {
+    color: #0f2c59;
+    font-size: 26px;
+    margin-bottom: 12px;
+    font-weight: 700;
+}
+
+.form-desc {
+    color: #666;
+    font-size: 14px;
+    margin-bottom: 30px;
+    line-height: 1.4;
+}
+
+.form-group {
+    margin-bottom: 22px;
+}
+
+.form-group label {
+    display: block;
+    color: #0f2c59;
+    font-weight: 600;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.form-group input, 
+.form-group select {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #ccd6e0;
+    border-radius: 6px;
+    font-size: 14px;
+    color: #333;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+.form-group input:focus, 
+.form-group select:focus {
+    border-color: #0f386b;
+}
+
+.form-group input::placeholder {
+    color: #a0aec0;
+}
+
+/* Botón de envío */
+.btn-enviar {
+    width: 100%;
+    background-color: #0b2240;
+    color: #ffffff;
+    border: none;
+    padding: 15px;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    margin-top: 10px;
+}
+
+.btn-enviar:hover {
+    background-color: #061326;
+}
+
+/* Footer de Derechos Reservados */
+.footer-copy {
+    background-color: #061326;
+    text-align: center;
+    color: #718096;
+    font-size: 12px;
+    padding: 25px 20px;
+    width: 100%;
+    display: block;
+    margin-top: 0;             /* Al ser 0, se pega directamente a la sección azul */
+}
+
+/* Adaptabilidad para Pantallas Pequeñas */
+@media (max-width: 768px) {
+    .hero-content h1 { font-size: 28px; }
+    .hero-content p { font-size: 15px; }
+    .formulario-container { padding: 25px; }
+    .producto-card { width: 100%; }
+}

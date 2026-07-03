@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Los 3 Estilos de CSS</title>
+    
+    <!-- 2. CSS INTERNO (Internal) -->
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f0f0f0;
+        }
+
+        h1 {
+            color: red;
+            text-align: center;
+            border-bottom: 3px solid red;
+            padding:c 10px;
+        }
+
+        .seccion {
+            background-color: white;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            color: #333;
+            border-left: 5px solid #007bff;
+            padding-left: 10px;
+        }
+
+        .codigo {
+            background-color: #f4f4f4;
+            border: 1px solid #ddd;
+            padding: 10px;
+            border-radius: 5px;
+            font-family: monospace;
+            font-size: 14px;
+            overflow-x: auto;
+        }
+    </style>
+
+    <!-- 3. CSS EXTERNO (External) -->
+    <link rel="stylesheet" href="estiloccs.css">
+</head>
+<body>
+
+
+
+
+    
+    <h1>Los 3 Estilos de CSS</h1>
+
+    <!-- 1. CSS EN LÍNEA (Inline) -->
+    <div class="seccion">
+        <h2>1. CSS EN LÍNEA (Inline)</h2>
+        <p>El estilo se escribe directamente en el atributo <strong>style</strong> de la etiqueta HTML.</p>
+        
+        <p style="color: blue; font-size: 18px; font-weight: bold;">✓ Este texto es azul, más grande y en negrita (CSS Inline)</p>
+        
+        <div class="codigo">
+            &lt;p style="color: blue; font-size: 18px; font-weight: bold;"&gt;<br>
+            &nbsp;&nbsp;Este es un ejemplo de CSS inline<br>
+            &lt;/p&gt;
+        </div>
+        
+        <p style="background-color: yellow; padding: 10px; border-radius: 5px;">
+            💡 Ventaja: Rápido para pruebas. Desventaja: No es reutilizable
+        </p>
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    <!-- 2. CSS INTERNO (Internal) -->
+    <div class="seccion">
+        <h2>2. CSS INTERNO (Internal)</h2>
+        <p>Los estilos se escriben dentro de la etiqueta <strong>&lt;style&gt;</strong> en el <strong>&lt;head&gt;</strong>.</p>
+        
+        <p id="texto-interno">✓ Este texto usa CSS interno (color rojo, centrado)</p>
+        
+        <div class="codigo">
+            &lt;style&gt;<br>
+            &nbsp;&nbsp;h1 {<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;color: red;<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;text-align: center;<br>
+            &nbsp;&nbsp;}<br>
+            &lt;/style&gt;
+        </div>
+        
+        <p style="background-color: lightgreen; padding: 10px; border-radius: 5px;">
+            💡 Ventaja: Organizado en un solo archivo. Desventaja: No se reutiliza en otros HTML
+        </p>
+    </div>
+
+    <!-- 3. CSS EXTERNO (External) -->
+    <div class="seccion">
+        <h2>3. CSS EXTERNO (External)</h2>
+        <p>Los estilos se guardan en un archivo <strong>.css</strong> separado y se enlazan con <strong>&lt;link&gt;</strong>.</p>
+        
+        <div class="caja-externa">✓ Esta caja usa CSS externo (estilos.css)</div>
+        
+        <div class="codigo">
+            &lt;link rel="stylesheet" href="estilos.css"&gt;
+        </div>
+        
+        <p style="background-color: lightblue; padding: 10px; border-radius: 5px;">
+            💡 Ventaja: Reutilizable en múltiples archivos HTML. Desventaja: Requiere archivo externo
+        </p>
+    </div>
+
+    
+    <style>
+        #texto-interno {
+            color: red;
+            text-align: center;
+            font-size: 16px;
+        }
+    </style>
+
+</body>
+</html>

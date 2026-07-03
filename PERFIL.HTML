@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Configuración de la Cuenta</title>
+    <link rel="stylesheet" href="perfil.css">
+</head>
+<body>
+    <div class="container">
+        <div class="profile-card">
+            <div class="avatar-container">
+                <img src="PERFIL.jpeg" alt="Foto de perfil" class="avatar">
+            </div>
+            <h2>Felix Caicedo Mercado</h2>
+            <p class="subtitle">Docente de Aplicaciones Web II y Lenguas Extranjeras</p>
+        </div>
+
+        <div class="form-card">
+            <h3>Configuración de la Cuenta</h3>
+            <form>
+                <div class="form-group">
+                    <label for="nombre">Nombre Completo:</label>
+                    <input type="text" id="nombre" value="Felix Caicedo Mercado">
+                </div>
+                <div class="form-group">
+                    <label for="correo">Correo Electrónico:</label>
+                    <input type="email" id="correo" value="felixcaicedo.mercado@uleam.edu.ec">
+                </div>
+                <div class="form-group">
+                    <label for="rol">Rol en el Proyecto:</label>
+                    <select id="rol">
+                        <option value="frontend" selected>Analista de Aplicaciones Web</option>
+                        <option value="backend">Maestro en idiomas nacionales e internacionales</option>
+                        <option value="disenador">Diseñador UI/UX</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="biografia">Biografía:</label>
+                    <textarea id="biografia" rows="4">Docente de Aplicaciones Web, con especializaciones en idiomas extranjeros, English B1 y Italiano </textarea>
+                </div>
+
+                <button type="submit" class="btn-submit">Guardar Cambios</button>
+            </form>
+        </div>
+    </div>
+</body>
+</html>

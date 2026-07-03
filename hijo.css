@@ -1,0 +1,45 @@
+/* Estilos generales para el contenedor */
+.menu-contenedor {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    max-width: 400px;
+    margin: 50px auto;
+    padding: 20px;
+    background-color: #f8fafc;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+/* Quitamos los estilos por defecto de las listas */
+.menu-contenedor ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+/* ======================================================= */
+/* SELECTOR HIJO DIRECTO (>)                               */
+/* ======================================================= */
+.nav-principal > li {
+    background-color: #38bdf8; /* Azul claro */
+    color: #0f172a;            /* Texto oscuro */
+    padding: 12px 20px;
+    margin-bottom: 8px;
+    border-radius: 6px;
+    font-weight: bold;
+    border-left: 5px solid #0284c7;
+}
+
+/* Estilos para el submenú */
+.sub-menu {
+    margin-top: 8px;
+    padding-left: 15px !important;
+}
+
+/* Elementos del submenú (nietos) */
+.sub-menu li {
+    background-color: transparent;
+    color: #64748b;
+    font-weight: normal;
+    padding: 6px 0;
+    border-left: none;
+}

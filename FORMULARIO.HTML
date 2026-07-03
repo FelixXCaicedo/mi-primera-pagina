@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Formulario HTML5 Interactivo</title>
+
+</head>
+
+<body>
+
+    <div class="contenedor">
+
+        <header>
+            <h1>Formulario de Registro</h1>
+        </header>
+
+        <section>
+
+            <form action="guardar.php" method="POST" enctype="multipart/form-data">
+
+                <div>
+                    <label for="nombre">Nombre:</label>
+                    <input type="text" id="nombre" name="nombre" placeholder="Ingrese su nombre" value="Manuel Medrano" required minlength="3">
+                </div>
+
+                <div>
+                    <label for="clave">Contraseña:</label>
+                    <input type="password" id="clave" name="clave" placeholder="Ingrese su contraseña" value="Secret123*" required minlength="8">
+                </div>
+
+                <div>
+                    <label for="correo">Correo:</label>
+                    <input type="email" id="correo" name="correo" placeholder="Ingrese su correo" value="usuario@correo.com" required>
+                </div>
+
+                <div>
+                    <label for="edad">Edad:</label>
+                    <input type="number" id="edad" name="edad" placeholder="Ingrese su edad" value="40" min="18" max="60">
+                </div>
+
+                <div>
+                    <label for="telefono">Teléfono:</label>
+                    <input type="tel" id="telefono" name="telefono" placeholder="Ingrese su teléfono" value="0987654321" pattern="[0-9]{10}">
+                </div>
+
+                <div>
+                    <label for="fecha">Fecha de nacimiento:</label>
+                    <input type="date" id="fecha" name="fecha" placeholder="Ingrese su fecha de nacimiento" value="2000-01-01">
+                </div>
+
+                <div>
+                    <label for="color">Color favorito:</label>
+                    <input type="color" id="color" name="color" placeholder="Seleccione su color" value="#4A90E2">
+                </div>
+
+                <div>
+                    <label for="nivel">Nivel de satisfacción:</label>
+                    <input type="range" id="nivel" name="nivel" placeholder="Seleccione su nivel" min="1" max="10" value="7">
+                </div>
+
+                <div>
+                    <label>Hobbies:</label>
+
+                    <div class="grupo">
+                        <input type="checkbox" id="musica" name="hobby" value="musica" checked>
+                        <label for="musica">Música</label>
+
+                        <input type="checkbox" id="deporte" name="hobby" value="deporte">
+                        <label for="deporte">Deporte</label>
+                    </div>
+                </div>
+
+                <div>
+                    <label>Género:</label>
+
+                    <div class="grupo">
+                        <input type="radio" id="masculino" name="genero" value="masculino" checked>
+                        <label for="masculino">Masculino</label>
+
+                        <input type="radio" id="femenino" name="genero" value="femenino">
+                        <label for="femenino">Femenino</label>
+                    </div>
+                </div>
+
+                <div>
+                    <label for="carrera">Carrera:</label>
+
+                    <input list="carreras" id="carrera" name="carrera" placeholder="Ingrese su carrera" value="Software">
+
+                    <datalist id="carreras">
+                        <option value="Tecnologías de la Información">
+                        <option value="Software">
+                        <option value="Ciberseguridad">
+                        <option value="Redes">
+                    </datalist>
+                </div>
+
+                <div>
+                    <label for="comentarios">Comentarios:</label>
+                    <textarea id="comentarios" name="comentarios" rows="5" placeholder="Ingrese sus comentarios">Comentarios por defecto.</textarea>
+                </div>
+
+                <div>
+                    <label for="archivo">Subir archivo:</label>
+                    <input type="file" id="archivo" name="archivo" placeholder="Seleccione su archivo">
+                </div>
+
+                <div>
+                    <button type="submit">Enviar Formulario</button>
+                </div>
+
+            </form>
+
+        </section>
+
+        <footer>
+            <p>Formulario HTML5 Interactivo - Desarrollo Web</p>
+        </footer>
+
+    </div>
+
+</body>
+
+</html>
